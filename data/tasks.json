@@ -1,0 +1,90 @@
+{
+  "akansha": {
+    "tasks": [
+      {
+        "id": 2,
+        "title": "study Node.js",
+        "description": "Understand class and methods",
+        "priority": "high",
+        "dueDate": "2025-12-20",
+        "completed": false,
+        "createdAt": "2025-12-16T19:46:16.255Z"
+      },
+      {
+        "id": 1,
+        "title": "Revise Node.js",
+        "description": "Understand class and methods",
+        "priority": "medium",
+        "dueDate": "2025-12-20",
+        "completed": true,
+        "createdAt": "2025-12-16T19:31:04.023Z"
+      }
+    ]
+  },
+  "rahul": {
+    "tasks": [
+      {
+        "id": 1,
+        "title": "Learn JavaScript",
+        "description": "Revise ES6 concepts",
+        "priority": "medium",
+        "dueDate": "2025-12-22",
+        "completed": false,
+        "createdAt": "2025-12-16T19:31:04.033Z"
+      },
+      {
+        "id": 2,
+        "title": "Learn JavaScript",
+        "description": "Revise ES6 concepts",
+        "priority": "medium",
+        "dueDate": "2025-12-22",
+        "completed": false,
+        "createdAt": "2025-12-16T19:46:16.266Z"
+      }
+    ]
+  },
+  "priya": {
+    "tasks": [
+      {
+        "id": 1,
+        "title": "Database Practice",
+        "description": "Practice SQL queries",
+        "priority": "high",
+        "dueDate": "2025-12-25",
+        "completed": false,
+        "createdAt": "2025-12-16T19:31:04.035Z"
+      },
+      {
+        "id": 2,
+        "title": "Database Practice",
+        "description": "Practice SQL queries",
+        "priority": "high",
+        "dueDate": "2025-12-25",
+        "completed": false,
+        "createdAt": "2025-12-16T19:46:16.268Z"
+      }
+    ]
+  },
+  "aman": {
+    "tasks": [
+      {
+        "id": 1,
+        "title": "Project Work",
+        "description": "Complete Task Management System",
+        "priority": "low",
+        "dueDate": null,
+        "completed": false,
+        "createdAt": "2025-12-16T19:31:04.042Z"
+      },
+      {
+        "id": 2,
+        "title": "Project Work",
+        "description": "Complete Task Management System",
+        "priority": "low",
+        "dueDate": null,
+        "completed": false,
+        "createdAt": "2025-12-16T19:46:16.270Z"
+      }
+    ]
+  }
+}
